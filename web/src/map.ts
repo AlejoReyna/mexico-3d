@@ -22,7 +22,7 @@ export function renderMap(container: HTMLElement, cities: City[]) {
   const center: [number, number] = [-102.5, 23.2]
   const map = new Atlas({
     container, center, zoom: overview(), minZoom: overview(), maxZoom: 6.3,
-    dragRotate: false, pitchWithRotate: false, touchPitch: false, attributionControl: false,
+    trackResize: false, dragRotate: false, pitchWithRotate: false, touchPitch: false, attributionControl: false,
     maxBounds: [[-140, 0], [-65, 45]],
     style: {
       version: 8,
@@ -36,12 +36,16 @@ export function renderMap(container: HTMLElement, cities: City[]) {
   map.addControl(new NavigationControl({ showCompass: false }), 'top-left')
   map.addControl(new ScaleControl({ unit: 'metric' }), 'bottom-left')
   const popup = new Popup({ anchor: 'bottom', offset: 23, maxWidth: '260px', focusAfterOpen: false, className: 'projects' })
-  map.on('resize', () => {
+  // A hidden container would make MapLibre substitute its default 400 px canvas.
+  const observer = new ResizeObserver(() => {
     if (!container.clientWidth || !container.clientHeight) return
     const national = map.getZoom() <= map.getMinZoom() + 0.01
+    map.resize()
     map.setMinZoom(overview())
     if (national) map.jumpTo({ center, zoom: overview() })
   })
+  observer.observe(container)
+  map.on('remove', () => observer.disconnect())
   document.querySelector<HTMLElement>('#reset')!.onclick = () => {
     popup.remove()
     map.flyTo({ center, zoom: overview(), duration: 850 })
