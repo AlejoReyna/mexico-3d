@@ -1,0 +1,22 @@
+name: Nueva ciudad
+description: Propón una ciudad o encuentra personas para construirla.
+title: "[Ciudad] "
+body:
+  - type: input
+    id: ciudad
+    attributes:
+      label: Ciudad y estado
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: ¿Qué te gustaría explorar en 3D?
+      description: Cuéntanos qué tienes y en qué te gustaría recibir ayuda.
+    validations:
+      required: true
+  - type: textarea
+    id: enlaces
+    attributes:
+      label: Enlaces públicos
+      description: Comparte demos, repositorios o fuentes de datos con sus licencias.

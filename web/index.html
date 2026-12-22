@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explora mapas, juegos y visores 3D de México. Comparte tu ciudad con la comunidad y descubre datos abiertos para construirla.">
+    <title>México 3D · Atlas abierto y comunitario</title>
+    <link rel="icon" href="./marca.svg">
+    <script type="module" src="./src/main.ts"></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="./"><img src="./marca.svg" alt="" width="42" height="36">México 3D</a>
+      <nav aria-label="Principal">
+        <a href="#mapa">Mapa</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="https://github.com/CoyStan/mexico-3d"><i data-lucide="code-xml"></i> GitHub</a>
+        <a class="button" href="#participa"><i data-lucide="plus"></i> Agregar ciudad</a>
+      </nav>
+    </header>
+    <main>
+      <h1>Atlas abierto de ciudades mexicanas <em>en 3D</em></h1>
+      <section id="mapa" aria-label="Mapa interactivo de México">
+        <div id="map"></div>
+        <button id="reset" title="Volver a la vista nacional" aria-label="Volver a la vista nacional">
+          <span>N</span>
+          <svg width="48" height="48" viewBox="-24 -24 48 48" aria-hidden="true">
+            <g fill="#b47b2b">
+              <path d="M0 -23 5 -5 22 0 5 5 0 23 -5 5 -22 0 -5 -5Z"/>
+              <path fill="#8b2243" d="M0 0V-23L-5 -5ZM0 0H22L5 -5ZM0 0V23L5 5ZM0 0H-22L-5 5Z"/>
+            </g>
+          </svg>
+        </button>
+        <a class="source" href="https://www.naturalearthdata.com/">Natural Earth</a>
+      </section>
+      <section id="proyectos">
+        <h2>Proyectos <em id="count"></em></h2>
+        <div id="cards"></div>
+      </section>
+      <aside id="participa">
+        <i data-lucide="landmark"></i>
+        <div>
+          <h2>¿Tu ciudad falta aquí?</h2>
+          <p>Buscamos proyectos de Tijuana, Acapulco, Monterrey, Guadalajara, Oaxaca, Mérida, Puebla y muchas ciudades más.</p>
+        </div>
+        <a class="button" href="https://github.com/CoyStan/mexico-3d/blob/main/CONTRIBUTING.md">+ Agregar mi ciudad (PR en GitHub)</a>
+        <div class="guides">
+          <a href="https://github.com/CoyStan/mexico-3d/tree/main/starter"><i data-lucide="layers"></i> Starter nacional de datos abiertos ↗</a>
+          <a href="https://github.com/CoyStan/mexico-3d/blob/main/spec/LANDMARK_SPEC.md"><i data-lucide="landmark"></i> Estándar de monumentos 3D ↗</a>
+        </div>
+      </aside>
+    </main>
+    <template id="card">
+      <article>
+        <div class="cover"></div>
+        <div class="body">
+          <div class="line"><strong></strong><span class="engine"></span></div>
+          <h3></h3>
+          <p></p>
+          <dl></dl>
+          <div class="credits">
+            <a class="author"><i data-lucide="user-round"></i></a>
+            <div class="tags"></div>
+          </div>
+          <div class="actions">
+            <a class="button open"><i data-lucide="play"></i>Abrir en 3D ↗</a>
+            <a class="button code"><i data-lucide="code-xml"></i></a>
+          </div>
+        </div>
+      </article>
+    </template>
+    <noscript>Activa JavaScript o consulta el <a href="https://github.com/CoyStan/mexico-3d/tree/main/cities">registro en GitHub</a>.</noscript>
+  </body>
+</html>

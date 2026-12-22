@@ -1,0 +1,16 @@
+{
+  "id": "cdmx-atlas",
+  "name": "Ciudad de México · Atlas 3D",
+  "state": "Ciudad de México",
+  "kind": "atlas",
+  "center": [-99.1332, 19.4326],
+  "summary": "Explora las 16 alcaldías con alturas del INEGI y predios del Catastro SAF.",
+  "stats": {"edificios": "2,223,119", "predios": "2.3 M", "monumentos": "265"},
+  "engine": "MapLibre + Three.js",
+  "live_url": "https://radar-normativo.com.mx/cdmx/",
+  "repo_url": null,
+  "author": {"name": "CoyStan", "handle": "@QuetzalRG", "github": "https://github.com/CoyStan"},
+  "data_sources": ["INEGI", "Catastro SAF", "OSM", "Overture Maps"],
+  "license": "Código privado. Cada fuente conserva sus términos.",
+  "status": "live"
+}

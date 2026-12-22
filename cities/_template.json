@@ -1,0 +1,16 @@
+{
+  "id": "",
+  "name": "",
+  "state": "",
+  "kind": "atlas",
+  "center": [null, null],
+  "summary": "",
+  "stats": {},
+  "engine": "",
+  "live_url": "",
+  "repo_url": null,
+  "author": {"name": "", "handle": "@", "github": "https://github.com/"},
+  "data_sources": [],
+  "license": "",
+  "status": "live"
+}

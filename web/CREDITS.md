@@ -1,0 +1,6 @@
+# Créditos del portal
+
+- Mapa de orientación elaborado con [Natural Earth](https://www.naturalearthdata.com/), dominio público. Combina países a 1:50m, divisiones estatales a 1:10m y relieve sombreado a 1:50m. La imagen Web Mercator cubre de 140° O a 65° O y del ecuador a 45° N. Los límites son ilustrativos.
+- Vista de Paseo de la Reforma tomada de [Atlas CDMX](https://radar-normativo.com.mx/cdmx/) de CoyStan. Créditos del visor: [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright), INEGI, Catastro SAF, SIG CDMX, Overture e IECM.
+- Vista de Tenochtitlan de [CDMX Time-Travel Eagle](https://github.com/CoyStan/cdmx-time-travel-eagle/blob/main/docs/tenochtitlan-1519.png), basada en [nim442/cdmx-eagle](https://github.com/nim442/cdmx-eagle). Consulta sus [fuentes y licencias](https://github.com/CoyStan/cdmx-time-travel-eagle/blob/main/CREDITS.md). Copyright (c) 2026 nim442. Se aplica el texto de permiso y exención de la [licencia MIT](../LICENSE).
+- [MapLibre GL JS](https://github.com/maplibre/maplibre-gl-js), [Lucide](https://lucide.dev/), Manrope y Source Serif 4 vía [Fontsource](https://fontsource.org/). Los archivos de licencia se incluyen en la distribución web.

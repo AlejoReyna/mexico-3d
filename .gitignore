@@ -1,0 +1,8 @@
+.qa/
+node_modules/
+dist/
+__pycache__/
+.venv/
+*.pmtiles
+*.geojsonseq
+work/

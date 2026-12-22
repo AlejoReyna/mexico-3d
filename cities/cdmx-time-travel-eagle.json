@@ -1,0 +1,16 @@
+{
+  "id": "cdmx-time-travel-eagle",
+  "name": "CDMX 1519 ⇄ 2026 · Time-Travel Eagle",
+  "state": "Ciudad de México",
+  "kind": "game",
+  "center": [-99.1332, 19.4326],
+  "summary": "Vuela entre Tenochtitlan y la CDMX actual. Basado en nim442/cdmx-eagle (MIT). Requiere WebGPU en escritorio.",
+  "stats": {"años de historia": "507", "épocas": "2", "portales": "6"},
+  "engine": "WebGPU",
+  "live_url": "https://coystan.github.io/cdmx-time-travel-eagle/",
+  "repo_url": "https://github.com/CoyStan/cdmx-time-travel-eagle",
+  "author": {"name": "CoyStan", "handle": "@QuetzalRG", "github": "https://github.com/CoyStan"},
+  "data_sources": ["INEGI", "OSM", "Overture Maps", "Atlas CDMX"],
+  "license": "MIT",
+  "status": "live"
+}
